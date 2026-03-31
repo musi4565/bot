@@ -1,0 +1,9 @@
+TOKEN = "8587840879:AAGNJe4kdHqu-B0AX2c8rOJjfGK-amgVWSE"
+
+DB_USER = "postgres"
+DB_PASSWORD = "1202"
+DB_NAME = "bot_db"
+DB_HOST = "localhost"
+
+ADMINS = [8235490900]
+DOCTORS = [8235490900]
